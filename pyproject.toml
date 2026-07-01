@@ -1,0 +1,15 @@
+[project]
+name = "spot-the-fake-photo"
+version = "0.1.0"
+description = "Real vs. photo-of-a-screen recapture detector"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy",
+    "pillow",
+    "pillow-heif",
+    "scikit-learn",
+    "scikit-image",
+    "scipy",
+    "joblib",
+    "flask",
+]

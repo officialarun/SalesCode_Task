@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Spot the Fake Photo — Live Demo</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 480px; margin: 40px auto; text-align: center; color: #222; }
+    video { width: 100%; border-radius: 8px; background: #000; }
+    #label { font-size: 1.6em; font-weight: bold; margin-top: 14px; }
+    #score { font-size: 1.05em; color: #666; }
+    #bar-track { height: 10px; background: #eee; border-radius: 5px; margin-top: 10px; overflow: hidden; }
+    #bar { height: 100%; width: 0%; transition: width 0.2s ease; }
+  </style>
+</head>
+<body>
+  <h2>Spot the Fake Photo</h2>
+  <p>Point the camera at a real object, then at a phone/laptop screen showing a picture.</p>
+  <video id="video" autoplay playsinline muted></video>
+  <canvas id="canvas" style="display:none;"></canvas>
+  <div id="label">—</div>
+  <div id="score">score: —</div>
+  <div id="bar-track"><div id="bar"></div></div>
+  <script src="{{ url_for('static', filename='main.js') }}"></script>
+</body>
+</html>
