@@ -1,9 +1,40 @@
-# Spot the Fake Photo
+<div align="center">
 
-Given a single image, decides whether it is a **real camera photo** (score → 0) or a
-**photo of a screen / printout** (score → 1). Built as a take-home assignment for SalesCode AI.
+<h1>🔍 Spot the Fake Photo</h1>
 
-> **📄 Full write-up — approach, accuracy, latency, cost, and trade-offs: [NOTE.md](NOTE.md)**
+<p>
+Real camera photo → <code>0.0</code> &nbsp;·&nbsp; Photo of a screen / printout → <code>1.0</code><br>
+<em>Take-home assignment for SalesCode AI &nbsp;·&nbsp; classical CV only &nbsp;·&nbsp; no GPU &nbsp;·&nbsp; no pretrained weights shipped</em>
+</p>
+
+<br>
+
+<table>
+<thead>
+<tr>
+<th>🎯&nbsp;Accuracy</th>
+<th>📈&nbsp;AUC-ROC</th>
+<th>⚡&nbsp;Warm&nbsp;Latency</th>
+<th>💰&nbsp;Cost&nbsp;/&nbsp;1K&nbsp;images</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td align="center"><b>94.0%</b><br><sub>group-aware 5-fold CV</sub></td>
+<td align="center"><b>0.982</b><br><sub>6,975 source photos · 27,900 samples</sub></td>
+<td align="center"><b>~43 ms</b><br><sub>i7-13650HX CPU, warm</sub></td>
+<td align="center"><b>~$0.001</b><br><sub>free on-device</sub></td>
+</tr>
+</tbody>
+</table>
+
+<br>
+
+[📄&nbsp;Approach&nbsp;&amp;&nbsp;Method](NOTE.md#approach) &nbsp;·&nbsp;
+[🔧&nbsp;What&nbsp;I'd&nbsp;Improve](NOTE.md#what-id-improve-with-more-time) &nbsp;·&nbsp;
+[📋&nbsp;Full&nbsp;Technical&nbsp;Write-up](NOTE.md)
+
+</div>
 
 ---
 
